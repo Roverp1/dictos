@@ -41,6 +41,8 @@ export const DeleteConfirmModal = ({
         width="35%"
         height={15}
         backgroundColor={theme.base00}
+        title={`Delete"${itemName}"?`}
+        titleColor={theme.base05}
       >
         <box
           flexGrow={1}
@@ -74,15 +76,6 @@ export const DeleteConfirmModal = ({
             <text fg={theme.base05}>[N]o</text>
           </box>
         </box>
-      </box>
-
-      <box
-        position="absolute"
-        width="35%"
-        height={15}
-        alignItems="center"
-      >
-        <text fg={theme.base05}>Delete"${itemName}"?</text>
       </box>
     </box>
   );
